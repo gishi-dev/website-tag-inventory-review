@@ -1,0 +1,13 @@
+{
+  "pages": [
+    {"name":"トップ","input":"なし","next":"サービス紹介","urlItems":"なし"},
+    {"name":"サービス紹介","input":"なし","next":"問い合わせフォーム","urlItems":"なし"},
+    {"name":"問い合わせフォーム","input":"あり","next":"受付完了","urlItems":"なし"},
+    {"name":"受付完了","input":"なし","next":null,"urlItems":"氏名、メールアドレス"}
+  ],
+  "tags": [
+    {"name":"解析タグA","purpose":"利用状況の集計","provider":"提供元A","pages":["トップ","サービス紹介","受付完了"],"receives":"閲覧ページ名、受付完了のURL全体","contract":"契約中","owner":"E01 Web担当","verifiedOn":null},
+    {"name":"広告タグB","purpose":"広告の効果の計測","provider":"提供元B","pages":["問い合わせフォーム"],"receives":null,"contract":"契約中","owner":null,"verifiedOn":null},
+    {"name":"チャットタグC","purpose":"チャットでの案内","provider":"提供元C","pages":["トップ","サービス紹介","問い合わせフォーム","受付完了"],"receives":"閲覧ページ名","contract":"終了","owner":"E03 総務","verifiedOn":null}
+  ]
+}
